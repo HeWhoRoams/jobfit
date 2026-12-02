@@ -36,12 +36,12 @@ Part of the requirements matrix:
 
 | Requirement | Type | Priya | Luis | Dana | Marcus |
 |---|---|---|---|---|---|
-| Bachelor's or equivalent | **Must-have** | ✅ Met | ✅ Met | ✅ Met | 🟡 Partial |
-| 5+ yrs data engineering | **Must-have** | ⭐ Exceeds | ⭐ Exceeds | ⭐ Exceeds | ❌ Missing |
-| On campus 3 days/week | **Must-have** | ❔ Confirm | ❔ Confirm | ❌ Missing | ✅ Met |
-| Dimensional modeling | Required | ✅ Met | 🟡 Partial | ✅ Met | 🟡 Partial |
-| Cloud data platform | Required | ✅ Met | 🟡 Partial | ✅ Met | 🟡 Partial |
-| Higher education experience | Preferred | ❌ Missing | ⭐ Exceeds | ❌ Missing | ❌ Missing |
+| Bachelor's or equivalent | **Must-have** | 🟢 Met | 🟢 Met | 🟢 Met | 🟡 Partial |
+| 5+ yrs data engineering | **Must-have** | 🟢 Exceeds | 🟢 Exceeds | 🟢 Exceeds | 🔴 Missing |
+| On campus 3 days/week | **Must-have** | Confirm | Confirm | 🔴 Missing | 🟢 Met |
+| Dimensional modeling | Required | 🟢 Met | 🟡 Partial | 🟢 Met | 🟡 Partial |
+| Cloud data platform | Required | 🟢 Met | 🟡 Partial | 🟢 Met | 🟡 Partial |
+| Higher education experience | Preferred | 🔴 Missing | 🟢 Exceeds | 🔴 Missing | 🔴 Missing |
 
 What this shows:
 - **Luis** passes the degree requirement through the equivalency.
@@ -62,7 +62,7 @@ A business analyst asks whether they're qualified for a PM role and what to chan
 | # | Requirement | Status | What's missing | Do this |
 |---|---|---|---|---|
 | 1 | 3+ yrs PM or 5+ yrs related role with significant product responsibilities (**Must-have**) | 🟡 Partial | Product ownership shown only in an 8-month interim stint | **Show it:** lead with the interim-PM stint as its own bullet (what you prioritized, what shipped); add a summary line that frames the move into PM |
-| 2 | Experimentation / A/B testing (Preferred) | ❌ Missing | No experiments designed or analyzed | **Close it:** add any before/after or pilot comparison you really did; otherwise learn the basics and be ready to explain how you'd test a scheduling-flow change |
+| 2 | Experimentation / A/B testing (Preferred) | 🔴 Missing | No experiments designed or analyzed | **Close it:** add any before/after or pilot comparison you really did; otherwise learn the basics and be ready to explain how you'd test a scheduling-flow change |
 | 3 | Owns roadmap and prioritization (Implied) | 🟡 Partial | Backlog facilitation only, no prioritization decisions | **Show it:** rewrite the interim bullet around trade-offs and what got cut or shipped |
 | 5 | Defines success metrics, reports outcomes (Implied) | 🟡 Partial | Built tracking, no defined metrics or reported outcomes | **Show it:** add the adoption numbers and who the dashboard reported to |
 

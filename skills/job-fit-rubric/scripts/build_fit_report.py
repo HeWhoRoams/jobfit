@@ -19,8 +19,9 @@ import sys
 STATUSES = ["Exceeds", "Met", "Partial", "Missing", "Unclear"]
 ORDER = {"Exceeds": 0, "Met": 1, "Partial": 2, "Missing": 3, "Unclear": 4}
 POINTS = {"Exceeds": 1.0, "Met": 1.0, "Partial": 0.5, "Missing": 0.0}
-ICON = {"Exceeds": "⭐ Exceeds", "Met": "✅ Met", "Partial": "🟡 Partial",
-        "Missing": "❌ Missing", "Unclear": "❔ Confirm"}
+# Only traffic-light dots; Exceeds shares Met's green and Confirm has no dot.
+ICON = {"Exceeds": "🟢 Exceeds", "Met": "🟢 Met", "Partial": "🟡 Partial",
+        "Missing": "🔴 Missing", "Unclear": "Confirm"}
 DEFAULT_WEIGHT = {"Required": 3, "Implied": 2, "Preferred": 1}
 PRIORITY_RANK = {"Required": 0, "Implied": 1, "Preferred": 2}
 TIER_VALUE = {"Strong": 4, "Good": 3, "Stretch": 2, "Not qualified": 1}
@@ -207,7 +208,7 @@ def render_md(data):
     L.append(f"# Job Fit {'Screen' if hiring else 'Report'}: {title}")
     L.append(f"*Assessed {data['_as_of']} against {len(reqs)} requirements from the posting"
              + (f" ({data['posting_source']})" if data.get("posting_source") else "") + ". "
-             "Legend: ⭐ Exceeds · ✅ Met · 🟡 Partial · ❌ Missing · ❔ Confirm (not knowable from a resume). "
+             "Legend: 🟢 Met or Exceeds · 🟡 Partial · 🔴 Missing · Confirm = not knowable from a resume. "
              "Match % = weighted share of requirements met (Partial = half credit; Confirm items excluded).*")
     L.append("")
     if data.get("summary"):
@@ -250,7 +251,7 @@ def render_md(data):
             meets = [r for r in reqs if c["assessments"][r["id"]]["status"] in ("Met", "Exceeds")]
             if meets:
                 L.append("\n**Meets:** " + "; ".join(
-                    (f"{r['label']} ⭐" if c["assessments"][r["id"]]["status"] == "Exceeds" else r["label"])
+                    (f"{r['label']} (exceeds)" if c["assessments"][r["id"]]["status"] == "Exceeds" else r["label"])
                     + f" — {cell(c['assessments'][r['id']].get('evidence'))}" for r in meets))
             gl = gaps(data, c)
             if gl:
@@ -310,7 +311,7 @@ def render_md(data):
                 L.append("")
 
     L.append("## Appendix: the rubric")
-    L.append("Must-haves decide eligibility (any ❌ on a must-have = Not qualified). "
+    L.append("Must-haves decide eligibility (a Missing must-have = Not qualified). "
              f"Tiers: **Strong** = no must-have gaps and ≥ {pct(STRONG_AT)} · **Good** = ≥ {pct(GOOD_AT)} · "
              "**Stretch** = below that · **Not qualified** = a must-have is missing. "
              "Years requirements are computed from role dates (overlaps counted once; Met at the required "
