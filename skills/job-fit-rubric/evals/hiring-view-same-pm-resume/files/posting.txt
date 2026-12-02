@@ -1,0 +1,22 @@
+Product Manager, Patient Experience — CareBridge (Series B digital health, Remote US)
+
+CareBridge builds scheduling and care-navigation software used by 120 hospital systems. We're hiring a Product Manager to own the patient-facing mobile app.
+
+Responsibilities
+- Own the roadmap for the patient mobile app (iOS/Android) and drive prioritization with engineering and design
+- Run discovery: interview patients and clinic staff, analyze usage data, and turn insights into problem statements
+- Write clear PRDs and user stories; work in two-week sprints with a squad of 6 engineers
+- Define success metrics and run A/B tests; report outcomes to leadership
+- Partner with Compliance to ensure features meet HIPAA requirements
+- Coordinate launches with Customer Success and Marketing
+
+Requirements
+- 3+ years of product management experience, or 5+ years in a closely related role (business analysis, UX, engineering) with significant product responsibilities
+- Experience shipping consumer-facing mobile or web products
+- Comfortable with SQL or product analytics tools (Amplitude, Mixpanel, Looker)
+- Excellent written communication
+
+Nice to have
+- Healthcare or other regulated-industry experience
+- Experience with experimentation / A/B testing
+- Experience working with enterprise customers

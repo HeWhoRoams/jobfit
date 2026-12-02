@@ -1,0 +1,12 @@
+{
+  "name": "jobfit",
+  "description": "Job-fit rubric skill: score resumes against a job posting",
+  "owner": { "name": "Tim" },
+  "plugins": [
+    {
+      "name": "job-fit-rubric",
+      "source": "./",
+      "description": "Score one or many resumes against a job posting with a consistent requirements checklist"
+    }
+  ]
+}

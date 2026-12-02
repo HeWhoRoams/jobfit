@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: job-seeker-pm-match
+expected_outcome: |
+  A match report for the job seeker. Recognizes the "or 5+ years in a closely related role" equivalency
+  (BA since 2017 with acting-PM stint), scores with resume evidence, separates presentation gaps (with
+  concrete bullet rewrites) from real gaps (no A/B testing, limited shipped-consumer ownership), never
+  suggests fabricating, and gives a candid bottom line on whether to apply.
+context:
+  scaffold_script: place-files.sh

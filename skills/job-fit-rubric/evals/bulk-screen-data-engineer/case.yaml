@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: bulk-screen-data-engineer
+expected_outcome: |
+  A rubric document and a scoring spreadsheet for the Senior Data Engineer posting. Gates are few and honor
+  "or equivalent" for the degree. The four candidates are scored with evidence and ranked: Priya strong;
+  Dana strong on skills but flagged on the on-campus requirement; Luis a possible fit via equivalent experience
+  (associate degree) with higher-ed and Azure strengths; Marcus weak despite keyword-heavy skills list.
+context:
+  scaffold_script: place-files.sh

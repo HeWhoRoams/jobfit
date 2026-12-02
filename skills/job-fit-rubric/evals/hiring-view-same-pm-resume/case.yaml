@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: hiring-view-same-pm-resume
+expected_outcome: |
+  The hiring-side view of the same resume used in job-seeker-pm-match. Statuses, match % and tier should agree
+  with the job-seeker run, showing both perspectives use the same logic; output is framed for a hiring manager
+  (phone-screen recommendation, interview questions) rather than resume advice.
+context:
+  scaffold_script: place-files.sh

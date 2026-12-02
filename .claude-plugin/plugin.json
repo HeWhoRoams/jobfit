@@ -1,0 +1,7 @@
+{
+  "name": "job-fit-rubric",
+  "version": "1.0.0",
+  "description": "Turn a job posting into a requirements checklist and score resumes against it: Met / Partial / Missing per requirement, total and relevant years, match %, fit tier and ranking. Works for hiring managers screening many applicants and job seekers checking one resume.",
+  "author": { "name": "Tim" },
+  "keywords": ["hiring", "resume", "job-posting", "rubric", "recruiting", "job-search"]
+}

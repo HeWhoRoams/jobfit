@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: rubric-from-thin-posting
+expected_outcome: |
+  A rubric document and blank scoring sheet for the panel. Few gates (experience incl. 1 yr lead,
+  driver's license) with education equivalency honored; implied criteria (ITSM/SLA management, incident
+  coordination, reporting, scheduling) labeled as implied; behaviorally anchored 1-5 scores; panel
+  calibration/consistency guidance.
